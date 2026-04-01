@@ -250,7 +250,7 @@ const ContactSection = () => {
                       type="tel"
                       value={formData.phone}
                       onChange={handleChange}
-                      placeholder="82523 00728"
+                      placeholder="Enter your phone number"
                       className={`bg-gray-900/50 border-purple-500/30 text-white placeholder:text-gray-500 focus:border-cyan-500/50 ${
                         errors.phone ? 'border-red-500' : ''
                       }`}
